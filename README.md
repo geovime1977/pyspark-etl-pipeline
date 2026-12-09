@@ -66,3 +66,21 @@ For Databricks: paste cells directly into a notebook. The `SparkSession` already
 - **Delta Live Tables (DLT)** — declarative pipeline with built-in data quality constraints
 - **MLflow** — log data quality metrics as run artifacts
 - **Databricks Jobs** — schedule daily ETL with dependency on upstream ingestion job
+
+## Exemplos de Uso
+
+### Instalação
+```bash
+uv venv && uv pip install -r requirements.txt
+```
+
+### Executar
+```bash
+# veja o README ou os arquivos principais do projeto
+```
+
+### Benchmark
+<!-- TODO: adicionar métricas de desempenho -->
+
+### Caso Real
+<!-- TODO: adicionar caso real de aplicação -->
